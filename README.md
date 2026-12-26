@@ -104,7 +104,7 @@ Refer to the circuit diagram for the remaining LCD and power connections.
 
 The demonstration video is available in:
 
-`docs/project_demo.mp4`
+`docs/Project Video.mp4`
 
 ## Applications
 
