@@ -54,9 +54,7 @@ Arduino Uno → Relay Module → Immersion Heater
 
 ## Circuit Diagram
 
-The circuit diagram is available in the `hardware/` directory.
-
-![Arduino Temperature Indicator and Controller Circuit](hardware/circuit_diagram.webp)
+![Circuit Diagram](Circuit%20Diagram.jpeg)
 
 ## Pin Connections
 
@@ -106,7 +104,7 @@ The demonstration video is available in:
 
 ## Project Demonstration
 
-[▶ Watch Project Demo](Project%20demo Video.mp4)
+[▶ Watch Project Demo](docs/Project%20demo%20Video.mp4)
 
 ## Applications
 
